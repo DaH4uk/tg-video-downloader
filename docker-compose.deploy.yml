@@ -2,6 +2,7 @@ services:
   server:
     container_name: tg-video-downloader
     image: ghcr.io/${IMAGE_NAME}:${VERSION}
+    restart: unless-stopped
     env_file:
       - .env
     environment:
